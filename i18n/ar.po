@@ -1,0 +1,43 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* user_excel_mail
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-04 12:19+0000\n"
+"PO-Revision-Date: 2025-08-04 15:25+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 3.6\n"
+
+#. module: user_excel_mail
+#: model:ir.model,name:user_excel_mail.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: user_excel_mail
+#: model:ir.model.fields,field_description:user_excel_mail.field_res_company__email2
+msgid "Default Email Address"
+msgstr "عنوان البريد الإلكتروني الافتراضي"
+
+#. module: user_excel_mail
+#: model:ir.model,name:user_excel_mail.model_res_users
+msgid "Excel File That Contain User Not Connected"
+msgstr "ملف Excel الذي يحتوي على المستخدم غير متصل"
+
+#. module: user_excel_mail
+#: model:ir.model.fields,field_description:user_excel_mail.field_res_users__login_date
+msgid "Latest authentication"
+msgstr "آخر تسجيل دخول"
+
+#. module: user_excel_mail
+#: model:ir.actions.server,name:user_excel_mail.ir_cron_user_not_active_ir_actions_server
+msgid "Users: Send Mail To Company"
+msgstr "المستخدمون: إرسال بريد إلى الشركة"
